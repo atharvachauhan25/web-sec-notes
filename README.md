@@ -24,8 +24,8 @@ Path: [Server-side vulnerabilities (Apprentice)](https://portswigger.net/web-sec
 
 | # | Topic | Status | Notes |
 |---|-------|--------|-------|
-| 01 | Path Traversal | In Progress | [01-path-traversal](./01-path-traversal/README.md) |
-| 02 | Access Control | Not Started | — |
+| 01 | Path Traversal | Completed | [01-path-traversal](./01-path-traversal/README.md) |
+| 02 | Access Control | In Progress | [02-access-control](./02-access-control/README.md) |
 | 03 | Authentication | Not Started | — |
 | 04 | Server-Side Request Forgery (SSRF) | Not Started | — |
 | 05 | File Upload Vulnerabilities | Not Started | — |
